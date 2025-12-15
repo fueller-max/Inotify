@@ -1,0 +1,10 @@
+master@ubuntu:~/dev/file_notyfier$ gcc file_notyfier.c -o file_notyfier
+master@ubuntu:~/dev/file_notyfier$ ./file_notyfier
+Watching the current directory
+File modified: a.txt
+File modified: b.txt
+
+
+master@ubuntu:~/dev/file_notyfier$ echo "foo" > a.txt
+master@ubuntu:~/dev/file_notyfier$ echo "bar" > b.txt
+
